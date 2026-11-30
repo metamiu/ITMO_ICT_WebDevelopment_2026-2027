@@ -1,0 +1,2764 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr2/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Лабораторная работа 3 - Веб-программирование. Ипатова Ульяна. К3339</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Ипатова Ульяна. К3339" class="md-header__button md-logo" aria-label="Веб-программирование. Ипатова Ульяна. К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Ипатова Ульяна. К3339
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Лабораторная работа 3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Ипатова Ульяна. К3339" class="md-nav__button md-logo" aria-label="Веб-программирование. Ипатова Ульяна. К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Ипатова Ульяна. К3339
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа 3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Постановка задачи
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Проектирование модели данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Проектирование модели данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-bustype" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Тип автобуса - BusType
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Автобус - Bus
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-route" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Маршрут - Route
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-passportdriver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Паспортные данные - PassportDriver
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-driverclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5. Класс водителя - DriverClass
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6. Водитель - Driver
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-salarytariff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7. Зарплатный тариф - SalaryTariff
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#38-driverassignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8. Закрепление - DriverAssignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#39-workshift" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9. Рабочая смена - WorkShift
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#310" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10. История и целостность данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Реализация сериализаторов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Реализация сериализаторов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Проверки полей и дат
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Пересечение зарплатных тарифов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Назначения и рабочие смены
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-viewset-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Реализация ViewSet и CRUD-операций
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Реализация ViewSet и CRUD-операций">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-http-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Ресурсы и HTTP-методы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Примеры CRUD-запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3. Защищённое удаление и изменение связанных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Реализация вложенных объектов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Реализация вложенных объектов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Связь один ко многим: тип автобуса и автобусы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Связь многие ко многим: водитель и маршруты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Реализация аналитических запросов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Реализация аналитических запросов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1. Водители маршрута и график их работы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2. Время начала и окончания движения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3. Общая протяжённость маршрутов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4. Автобусы, не вышедшие на линию
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5. Количество работающих водителей каждого класса
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#76" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6. Сводный отчёт по автобусному парку
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.6. Сводный отчёт по автобусному парку">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отбор актуальных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Общая статистика
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Группировка по типам автобусов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные маршруты и участники
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Средний возраст и общий стаж
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура ответа и ручная проверка
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Расчёт стажа и оклада водителей
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Расчёт стажа и оклада водителей">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Общий стаж в полных месяцах
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. Определение тарифного оклада
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. Вычисляемые поля API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Регистрация, аутентификация и права доступа
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Регистрация, аутентификация и права доступа">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1. Настройки и основные запросы Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2. Разграничение прав
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3. Остальные стандартные маршруты Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Тестирование
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Тестирование">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-postman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1. Ручная проверка в Postman
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2. Автоматические тесты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Постановка задачи
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Проектирование модели данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Проектирование модели данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-bustype" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Тип автобуса - BusType
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Автобус - Bus
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-route" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Маршрут - Route
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-passportdriver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Паспортные данные - PassportDriver
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-driverclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5. Класс водителя - DriverClass
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6. Водитель - Driver
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-salarytariff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7. Зарплатный тариф - SalaryTariff
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#38-driverassignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8. Закрепление - DriverAssignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#39-workshift" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9. Рабочая смена - WorkShift
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#310" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10. История и целостность данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Реализация сериализаторов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Реализация сериализаторов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Проверки полей и дат
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Пересечение зарплатных тарифов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3. Назначения и рабочие смены
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-viewset-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Реализация ViewSet и CRUD-операций
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Реализация ViewSet и CRUD-операций">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-http-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Ресурсы и HTTP-методы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-crud-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Примеры CRUD-запросов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3. Защищённое удаление и изменение связанных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Реализация вложенных объектов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Реализация вложенных объектов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Связь один ко многим: тип автобуса и автобусы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Связь многие ко многим: водитель и маршруты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Реализация аналитических запросов
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Реализация аналитических запросов">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1. Водители маршрута и график их работы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2. Время начала и окончания движения
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3. Общая протяжённость маршрутов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4. Автобусы, не вышедшие на линию
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5. Количество работающих водителей каждого класса
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#76" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6. Сводный отчёт по автобусному парку
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.6. Сводный отчёт по автобусному парку">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отбор актуальных данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Общая статистика
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Группировка по типам автобусов
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные маршруты и участники
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Средний возраст и общий стаж
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура ответа и ручная проверка
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Расчёт стажа и оклада водителей
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Расчёт стажа и оклада водителей">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Общий стаж в полных месяцах
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. Определение тарифного оклада
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. Вычисляемые поля API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Регистрация, аутентификация и права доступа
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Регистрация, аутентификация и права доступа">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1. Настройки и основные запросы Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2. Разграничение прав
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93-djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3. Остальные стандартные маршруты Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Тестирование
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Тестирование">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-postman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1. Ручная проверка в Postman
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2. Автоматические тесты
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3">Лабораторная работа №3</h1>
+<p><strong>Разработка REST API для диспетчера автобусного парка средствами Django REST Framework</strong></p>
+<h2 id="1">1. Цель работы</h2>
+<p>Цель работы - изучить Django REST Framework и разработать REST API для управления данными автобусного парка. В ходе работы были реализованы CRUD-операции, обработка связанных моделей, вложенные ответы, проверки входных данных и аналитические запросы. Для регистрации и токенной аутентификации пользователей использовался Djoser.</p>
+<h2 id="2">2. Постановка задачи</h2>
+<p>По условию варианта необходимо создать программную систему для диспетчера автобусного парка частной транспортной фирмы. Система должна хранить сведения о водителях, их паспортных данных и классах, зарплатных тарифах, автобусах и маршрутах. Вместимость автобуса определяется его типом, а тарифный оклад водителя — классом и общим стажем.</p>
+<p>Водитель закрепляется за автобусом и маршрутом на определённый период. Для закрепления составляются рабочие смены. Если автобус неисправен или водитель отсутствует, в выполненной смене можно указать замену. Отменённые смены сохраняются вместе с причиной отмены.</p>
+<p>Необходимо обеспечить просмотр, добавление, изменение и допустимое удаление записей. Увольнение водителя и списание автобуса оформляются изменением соответствующих дат, чтобы не терять историю работы.</p>
+<p>Вариант предусматривает шесть аналитических запросов:</p>
+<ol>
+<li>Список водителей определённого маршрута с графиком их работы.</li>
+<li>Время начала и окончания движения автобусов на каждом маршруте.</li>
+<li>Общая протяжённость маршрутов, обслуживаемых автопарком.</li>
+<li>Автобусы, не вышедшие на линию в заданный день, и причины невыхода.</li>
+<li>Количество работающих водителей каждого класса.</li>
+<li>Сводный отчёт по типам автобусов с характеристиками маршрутов, списками автобусов и водителей, количеством объектов, суммарной протяжённостью маршрутов, средним возрастом и стажем водителей.</li>
+</ol>
+<p>Отдельное требование лабораторной работы - реализовать GET-запросы с вложенными объектами для связей «один ко многим» и «многие ко многим».</p>
+<h2 id="3">3. Проектирование модели данных</h2>
+<p>В приложении <code>transport</code> созданы девять собственных моделей. Для каждой явно задано имя таблицы через <code>Meta.db_table</code>. Первичные ключи - автоматически формируемые целочисленные поля <code>AutoField</code>.</p>
+<h3 id="31-bustype">3.1. Тип автобуса - BusType</h3>
+<p>Модель хранит общие характеристики автобусов одного типа, поэтому вместимость не дублируется в каждой записи автобуса.</p>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bus_type_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>type_name</code></td>
+<td>Уникальное название типа, до 100 символов</td>
+</tr>
+<tr>
+<td><code>capacity</code></td>
+<td>Вместимость автобуса, целое число</td>
+</tr>
+</tbody>
+</table>
+<p>Один тип связан с несколькими автобусами. Обратная связь называется <code>buses</code>.</p>
+<h3 id="32-bus">3.2. Автобус - Bus</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bus_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>registration_number</code></td>
+<td>Уникальный государственный номер, до 20 символов</td>
+</tr>
+<tr>
+<td><code>bus_type</code></td>
+<td>Внешний ключ на <code>BusType</code></td>
+</tr>
+<tr>
+<td><code>arrival_date</code></td>
+<td>Дата поступления автобуса в автопарк</td>
+</tr>
+<tr>
+<td><code>write_off_date</code></td>
+<td>Необязательная дата списания; <code>null</code> означает, что дата не указана</td>
+</tr>
+</tbody>
+</table>
+<p>Связь типа с автобусом реализована следующим образом:</p>
+<pre><code class="language-python">bus_type = models.ForeignKey(
+    BusType,
+    on_delete=models.PROTECT,
+    related_name=&quot;buses&quot;
+)
+</code></pre>
+<p><code>related_name="buses"</code> позволяет получить автобусы через <code>bus_type.buses.all()</code>. <code>PROTECT</code> запрещает удалить тип, который используется автобусами.</p>
+<h3 id="33-route">3.3. Маршрут - Route</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>route_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>route_number</code></td>
+<td>Уникальный положительный номер маршрута</td>
+</tr>
+<tr>
+<td><code>start_point</code>, <code>end_point</code></td>
+<td>Названия начального и конечного пунктов</td>
+</tr>
+<tr>
+<td><code>service_start_time</code>, <code>service_end_time</code></td>
+<td>Время начала и окончания движения</td>
+</tr>
+<tr>
+<td><code>interval_minutes</code></td>
+<td>Интервал движения в минутах</td>
+</tr>
+<tr>
+<td><code>duration_minutes</code></td>
+<td>Длительность движения от конечного пункта до конечного пункта в минутах</td>
+</tr>
+<tr>
+<td><code>is_active</code></td>
+<td>Признак действующего маршрута; по умолчанию <code>True</code></td>
+</tr>
+</tbody>
+</table>
+<p>В данном варианте протяжённость выражается в минутах, а не в километрах. Время обслуживания маршрута не является временем смены отдельного водителя. Окончание движения после полуночи допускается: отдельной проверки <code>service_end_time &gt; service_start_time</code> нет.</p>
+<h3 id="34-passportdriver">3.4. Паспортные данные - PassportDriver</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>passport_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>passport_series</code></td>
+<td>Серия паспорта, до 10 символов</td>
+</tr>
+<tr>
+<td><code>passport_number</code></td>
+<td>Номер паспорта, до 20 символов</td>
+</tr>
+<tr>
+<td><code>passport_issue_date</code></td>
+<td>Дата выдачи</td>
+</tr>
+<tr>
+<td><code>passport_issued_by</code></td>
+<td>Кем выдан паспорт, до 255 символов</td>
+</tr>
+</tbody>
+</table>
+<p>Для пары серии и номера задано <code>unique_together</code>, поэтому одинаковые паспортные данные нельзя сохранить повторно. Связь с водителем - один к одному; обратное имя - <code>driver</code>.</p>
+<h3 id="35-driverclass">3.5. Класс водителя - DriverClass</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>class_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>class_name</code></td>
+<td>Уникальное название класса, до 30 символов</td>
+</tr>
+</tbody>
+</table>
+<p>Один класс может быть указан у нескольких водителей и нескольких зарплатных тарифов. Обратные связи называются <code>drivers</code> и <code>salary_tariffs</code>.</p>
+<h3 id="36-driver">3.6. Водитель - Driver</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>driver_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>last_name</code>, <code>first_name</code>, <code>middle_name</code></td>
+<td>Фамилия, имя и необязательное отчество</td>
+</tr>
+<tr>
+<td><code>birth_date</code></td>
+<td>Дата рождения</td>
+</tr>
+<tr>
+<td><code>passport</code></td>
+<td>Связь один к одному с паспортом</td>
+</tr>
+<tr>
+<td><code>driver_class</code></td>
+<td>Внешний ключ на класс водителя; столбец БД называется <code>class_id</code></td>
+</tr>
+<tr>
+<td><code>employment_date</code></td>
+<td>Дата трудоустройства в автопарк</td>
+</tr>
+<tr>
+<td><code>experience_months_before_employment</code></td>
+<td>Предыдущий стаж в месяцах; по умолчанию 0</td>
+</tr>
+<tr>
+<td><code>dismissal_date</code></td>
+<td>Необязательная дата увольнения</td>
+</tr>
+<tr>
+<td><code>user</code></td>
+<td>Необязательная связь один к одному с учётной записью Django</td>
+</tr>
+<tr>
+<td><code>routes</code></td>
+<td>Связь многие ко многим с маршрутами через <code>DriverAssignment</code></td>
+</tr>
+</tbody>
+</table>
+<p>Паспорт связан с одним водителем:</p>
+<pre><code class="language-python">passport = models.OneToOneField(
+    PassportDriver,
+    on_delete=models.PROTECT,
+    related_name=&quot;driver&quot;
+)
+</code></pre>
+<p>Учётная запись не обязательна для хранения сведений о водителе. Для неё используется <code>on_delete=models.SET_NULL</code>: удаление пользователя не удаляет водителя, а очищает связь <code>user</code>. Это отличается от защищённых связей с паспортом и классом. Стандартная модель <code>User</code> хранит учётную запись, а <code>Driver</code> - сведения о сотруднике автопарка. Регистрация пользователя не создаёт водителя автоматически.</p>
+<p>Связь с маршрутами объявлена через промежуточную модель:</p>
+<pre><code class="language-python">routes = models.ManyToManyField(
+    Route,
+    through=&quot;DriverAssignment&quot;,
+    related_name=&quot;drivers&quot;
+)
+</code></pre>
+<p>Промежуточная модель необходима, поскольку связь содержит не только водителя и маршрут, но и конкретный автобус, дату начала и дату окончания закрепления.</p>
+<h3 id="37-salarytariff">3.7. Зарплатный тариф - SalaryTariff</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tariff_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>driver_class</code></td>
+<td>Внешний ключ на <code>DriverClass</code>, столбец <code>class_id</code></td>
+</tr>
+<tr>
+<td><code>experience_from_month</code></td>
+<td>Нижняя включённая граница стажа в месяцах</td>
+</tr>
+<tr>
+<td><code>experience_to_month</code></td>
+<td>Верхняя включённая граница; <code>null</code> — без верхнего ограничения</td>
+</tr>
+<tr>
+<td><code>monthly_salary</code></td>
+<td>Месячный оклад, <code>DecimalField(max_digits=12, decimal_places=2)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Суммы и диапазоны берутся из базы, а не задаются в алгоритме расчёта оклада. Тарифы разных классов могут иметь одинаковые диапазоны.</p>
+<h3 id="38-driverassignment">3.8. Закрепление - DriverAssignment</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>assignment_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>driver</code></td>
+<td>Внешний ключ на водителя</td>
+</tr>
+<tr>
+<td><code>bus</code></td>
+<td>Внешний ключ на автобус</td>
+</tr>
+<tr>
+<td><code>route</code></td>
+<td>Внешний ключ на маршрут</td>
+</tr>
+<tr>
+<td><code>start_date</code></td>
+<td>Дата начала закрепления</td>
+</tr>
+<tr>
+<td><code>end_date</code></td>
+<td>Необязательная дата окончания; <code>null</code> — бессрочное закрепление</td>
+</tr>
+</tbody>
+</table>
+<p>Все три внешних ключа используют <code>PROTECT</code> и обратное имя <code>assignments</code>. Один автобус может обслуживаться несколькими водителями в разные смены. При этом периоды основных закреплений одного водителя не должны пересекаться.</p>
+<h3 id="39-workshift">3.9. Рабочая смена - WorkShift</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shift_id</code></td>
+<td>Первичный ключ</td>
+</tr>
+<tr>
+<td><code>assignment</code></td>
+<td>Внешний ключ на назначение; обратная связь <code>shifts</code></td>
+</tr>
+<tr>
+<td><code>planned_start_at</code>, <code>planned_end_at</code></td>
+<td>Плановые дата и время начала и окончания смены</td>
+</tr>
+<tr>
+<td><code>actual_driver</code></td>
+<td>Необязательный фактический водитель; обратная связь <code>actual_shifts</code></td>
+</tr>
+<tr>
+<td><code>actual_bus</code></td>
+<td>Необязательный фактический автобус; обратная связь <code>actual_shifts</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>planned</code>, <code>completed</code> или <code>cancelled</code>; по умолчанию <code>planned</code></td>
+</tr>
+<tr>
+<td><code>deviation_reason</code></td>
+<td><code>bus_breakdown</code>, <code>driver_absence</code>, <code>other</code> либо пустая строка</td>
+</tr>
+</tbody>
+</table>
+<p>Все внешние ключи этой модели защищены <code>PROTECT</code>. Пример связи с назначением и фактическим участником:</p>
+<pre><code class="language-python">assignment = models.ForeignKey(
+    DriverAssignment,
+    on_delete=models.PROTECT,
+    related_name=&quot;shifts&quot;
+)
+
+actual_driver = models.ForeignKey(
+    Driver,
+    on_delete=models.PROTECT,
+    related_name=&quot;actual_shifts&quot;,
+    null=True,
+    blank=True
+)
+</code></pre>
+<p>Закрепление описывает постоянную принадлежность водителя к автобусу и маршруту на период. Смена задаёт конкретный интервал работы по этому закреплению. Фактические участники показывают, кто и на каком автобусе выполнил смену. Поэтому разовую замену можно отразить без изменения основного закрепления.</p>
+<p>В модели нет отдельных полей фактического времени начала и окончания: для проверок и аналитики используются интервалы <code>planned_start_at</code> и <code>planned_end_at</code>, а выполненность определяется статусом.</p>
+<h3 id="310">3.10. История и целостность данных</h3>
+<p>Даты увольнения, списания и окончания назначения позволяют сохранять исторические записи. Конечные даты включаются в период. Например, автобус с датой списания, совпадающей с датой отчёта, ещё учитывается в этот день. Обычные CRUD-списки показывают и исторические записи; аналитические запросы применяют свои фильтры актуальности.</p>
+<p><code>PROTECT</code> сохраняет связанные данные: нельзя удалить назначение с рабочими сменами или водителя с назначениями. Имена обратных связей позволяют обращаться к зависимым объектам, например <code>driver.assignments.all()</code> и <code>assignment.shifts.all()</code>.</p>
+<p>Все девять моделей зарегистрированы в <code>transport/admin.py</code> через <code>admin.site.register()</code>, поэтому доступны в стандартной административной панели <code>/admin/</code>. Среди подготовленных изображений отдельной схемы базы данных нет; связи описаны выше.</p>
+<h2 id="4">4. Реализация сериализаторов</h2>
+<p>Сериализаторы преобразуют объекты моделей в данные для JSON-ответов, разбирают входные данные и проверяют их до сохранения. В <code>transport/serializers.py</code> реализованы девять основных классов: <code>BusTypeSerializer</code>, <code>BusSerializer</code>, <code>RouteSerializer</code>, <code>PassportDriverSerializer</code>, <code>DriverClassSerializer</code>, <code>DriverSerializer</code>, <code>SalaryTariffSerializer</code>, <code>DriverAssignmentSerializer</code> и <code>WorkShiftSerializer</code>. Для вложенных ответов добавлены <code>BusTypeDetailSerializer</code> и <code>DriverDetailSerializer</code>.</p>
+<p>Простой сериализатор класса водителя получает поля и стандартные проверки из модели:</p>
+<pre><code class="language-python">class DriverClassSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = DriverClass
+        fields = [&quot;class_id&quot;, &quot;class_name&quot;]
+</code></pre>
+<p>Связанные объекты в основных сериализаторах передаются по идентификаторам. DRF самостоятельно проверяет существование указанных объектов, типы полей, обязательность и ограничения уникальности. Первичные ключи формируются автоматически.</p>
+<h3 id="41">4.1. Проверки полей и дат</h3>
+<p>Для вместимости автобуса, номера маршрута, интервала и длительности движения, а также оклада проверяются значения строго больше нуля. Пример отдельной проверки поля:</p>
+<pre><code class="language-python">def validate_route_number(self, value):
+    if value &lt;= 0:
+        raise serializers.ValidationError(&quot;Номер маршрута должен быть больше нуля.&quot;)
+    return value
+</code></pre>
+<p>Дата выдачи паспорта и дата рождения не могут находиться в будущем. Трудоустройство должно быть позже рождения, а увольнение - не раньше трудоустройства. Списание автобуса не может предшествовать поступлению.</p>
+<p>При PATCH часть полей отсутствует. Поэтому для взаимосвязанных полей используются новые значения из <code>attrs</code>, а для остальных - сохранённые значения <code>self.instance</code>. Это видно в проверке автобуса:</p>
+<pre><code class="language-python">def validate(self, attrs):
+    arrival_date = attrs.get(&quot;arrival_date&quot;, getattr(self.instance, &quot;arrival_date&quot;, None))
+    write_off_date = attrs.get(&quot;write_off_date&quot;, getattr(self.instance, &quot;write_off_date&quot;, None))
+    if arrival_date is not None and write_off_date is not None:
+        if write_off_date &lt; arrival_date:
+            raise serializers.ValidationError({
+                &quot;write_off_date&quot;: &quot;Дата списания не может быть раньше даты поступления.&quot;,
+            })
+    return attrs
+</code></pre>
+<p>На следующем снимке отрицательная вместимость отклонена с кодом 400. Для отрицательного числа срабатывает стандартная проверка поля DRF; дополнительная проверка сериализатора также запрещает нулевую вместимость.</p>
+<p><img alt="Ошибка при отрицательной вместимости" src="../images/%D0%BD%D0%B5%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D1%8B%D0%B5_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.png" /></p>
+<p><em>Рисунок 1 - PATCH с некорректной вместимостью, ответ 400.</em></p>
+<p><img alt="Списание раньше поступления" src="../images/%D0%BD%D0%B5%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82_%D0%B4%D0%B0%D1%82%D0%B0.png" /></p>
+<p><em>Рисунок 2 — отклонение даты списания, предшествующей поступлению автобуса.</em></p>
+<h3 id="42">4.2. Пересечение зарплатных тарифов</h3>
+<p>Сначала проверяется порядок границ стажа. Затем выбираются тарифы того же класса, а редактируемая запись исключается из сравнения. Обычный цикл пропускает диапазоны, расположенные полностью до или после нового диапазона. Если ни одно из этих условий не выполнено, диапазоны пересекаются:</p>
+<pre><code class="language-python">driver_class = attrs.get(&quot;driver_class&quot;, getattr(self.instance, &quot;driver_class&quot;, None))
+if driver_class is not None and experience_from is not None:
+    tariffs = SalaryTariff.objects.filter(driver_class=driver_class)
+    if self.instance is not None:
+        tariffs = tariffs.exclude(pk=self.instance.pk)
+    for tariff in tariffs:
+        if tariff.experience_to_month is not None:
+            if tariff.experience_to_month &lt; experience_from:
+                continue
+        if experience_to is not None and experience_to &lt; tariff.experience_from_month:
+            continue
+        raise serializers.ValidationError(
+            &quot;Диапазон стажа пересекается с другим тарифом этого класса водителей.&quot;,
+        )
+</code></pre>
+<p>Границы включаются в диапазон: 0–35 и 36–59 допустимы, а 0–35 и 35–59 пересекаются. Отсутствующая верхняя граница означает неограниченный диапазон.</p>
+<p><img alt="Пересечение диапазонов тарифов" src="../images/%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D1%80%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85_%D1%82%D0%B0%D1%80%D0%B8%D1%84%D0%BE%D0%B2.png" /></p>
+<p><em>Рисунок 3 - попытка создать пересекающийся тариф для того же класса, ответ 400.</em></p>
+<h3 id="43">4.3. Назначения и рабочие смены</h3>
+<p>Назначение не может начинаться раньше трудоустройства водителя или поступления автобуса. Если известна дата увольнения либо списания, назначение должно иметь окончание не позже этой даты. Для одного водителя проверяются пересечения периодов; при редактировании сама запись исключается. На неактивный маршрут нельзя создать или перевести действующее назначение. Корректные исторические назначения допускаются, а существующее назначение можно завершить при сохранении его участников и начала периода.</p>
+<p>Для рабочей смены окончание должно быть позже начала. Даты смены переводятся в часовой пояс проекта и сравниваются с периодом назначения:</p>
+<pre><code class="language-python">if assignment is not None and planned_start is not None and planned_end is not None:
+    project_timezone = timezone.get_default_timezone()
+    start_date = timezone.localtime(planned_start, project_timezone).date()
+    end_date = timezone.localtime(planned_end, project_timezone).date()
+    if start_date &lt; assignment.start_date:
+        raise serializers.ValidationError(&quot;Смена начинается раньше периода назначения.&quot;)
+    if assignment.end_date is not None and end_date &gt; assignment.end_date:
+        raise serializers.ValidationError(&quot;Смена заканчивается после периода назначения.&quot;)
+</code></pre>
+<p>Для статуса <code>completed</code> обязательны фактические водитель и автобус. Проверяется, что фактический водитель трудоустроен, а фактический автобус поступил в автопарк к началу смены; окончание смены не должно выходить за увольнение или списание. Это важно и при заменах.</p>
+<p>Для <code>cancelled</code> обязательна причина, а фактические участники не допускаются. При замене водителя или автобуса необходимо указать причину отклонения.</p>
+<p>Проверка пересечений учитывает плановых участников для запланированных смен и фактических - для выполненных. Отменённые смены исключаются. Для пересекающихся интервалов используются условия <code>planned_start_at &lt; новое_окончание</code> и <code>planned_end_at &gt; новое_начало</code>, поэтому следующая смена может начаться ровно при окончании предыдущей. Текущая запись при обновлении исключается.</p>
+<h2 id="5-viewset-crud-">5. Реализация ViewSet и CRUD-операций</h2>
+<p>Для каждой модели создан стандартный <code>ModelViewSet</code>. <code>queryset</code> определяет набор объектов, а <code>serializer_class</code> — сериализатор для чтения и записи. Например, тарифы обслуживаются следующим классом:</p>
+<pre><code class="language-python">class SalaryTariffViewSet(viewsets.ModelViewSet):
+    queryset = SalaryTariff.objects.all()
+    serializer_class = SalaryTariffSerializer
+    permission_classes = [IsAdminUser]
+</code></pre>
+<p><code>ModelViewSet</code> предоставляет обычные операции без ручного написания каждого обработчика. Во всех девяти представлениях установлено <code>IsAdminUser</code>: служебные данные доступны сотрудникам с <code>is_staff=True</code>.</p>
+<h3 id="61-http-">6.1. Ресурсы и HTTP-методы</h3>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>Модель</th>
+<th>ViewSet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/bus-types/</code></td>
+<td><code>BusType</code></td>
+<td><code>BusTypeViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/buses/</code></td>
+<td><code>Bus</code></td>
+<td><code>BusViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/routes/</code></td>
+<td><code>Route</code></td>
+<td><code>RouteViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/passports/</code></td>
+<td><code>PassportDriver</code></td>
+<td><code>PassportDriverViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/driver-classes/</code></td>
+<td><code>DriverClass</code></td>
+<td><code>DriverClassViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/drivers/</code></td>
+<td><code>Driver</code></td>
+<td><code>DriverViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/salary-tariffs/</code></td>
+<td><code>SalaryTariff</code></td>
+<td><code>SalaryTariffViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/assignments/</code></td>
+<td><code>DriverAssignment</code></td>
+<td><code>DriverAssignmentViewSet</code></td>
+</tr>
+<tr>
+<td><code>/api/shifts/</code></td>
+<td><code>WorkShift</code></td>
+<td><code>WorkShiftViewSet</code></td>
+</tr>
+</tbody>
+</table>
+<p>Для <strong>каждого</strong> ресурса из таблицы доступны следующие операции. Здесь <code>&lt;ресурс&gt;</code> - соответствующее имя, а <code>&lt;id&gt;</code> - первичный ключ объекта.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Действие</th>
+<th>Успешный ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/&lt;ресурс&gt;/</code></td>
+<td>Список объектов</td>
+<td>200</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/&lt;ресурс&gt;/&lt;id&gt;/</code></td>
+<td>Один объект</td>
+<td>200</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/&lt;ресурс&gt;/</code></td>
+<td>Создание</td>
+<td>201</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td><code>/api/&lt;ресурс&gt;/&lt;id&gt;/</code></td>
+<td>Полное обновление</td>
+<td>200</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>/api/&lt;ресурс&gt;/&lt;id&gt;/</code></td>
+<td>Частичное обновление</td>
+<td>200</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/api/&lt;ресурс&gt;/&lt;id&gt;/</code></td>
+<td>Удаление при отсутствии защищённых зависимостей</td>
+<td>204</td>
+</tr>
+</tbody>
+</table>
+<p>Маршруты создаются автоматически с помощью <code>DefaultRouter</code> в <code>transport/urls.py</code>:</p>
+<pre><code class="language-python">router = DefaultRouter()
+router.register(&quot;bus-types&quot;, BusTypeViewSet)
+router.register(&quot;buses&quot;, BusViewSet)
+router.register(&quot;routes&quot;, RouteViewSet)
+router.register(&quot;passports&quot;, PassportDriverViewSet)
+router.register(&quot;driver-classes&quot;, DriverClassViewSet)
+router.register(&quot;drivers&quot;, DriverViewSet)
+router.register(&quot;salary-tariffs&quot;, SalaryTariffViewSet)
+router.register(&quot;assignments&quot;, DriverAssignmentViewSet)
+router.register(&quot;shifts&quot;, WorkShiftViewSet)
+
+urlpatterns = router.urls
+</code></pre>
+<p>В <code>bus_park/urls.py</code> маршруты приложения подключены под префиксом <code>api/</code>. Роутер также формирует служебный корневой GET <code>/api/</code>, ответы на HEAD и OPTIONS и варианты адресов с суффиксом формата. Это стандартные возможности DRF, а не отдельные запросы предметной области. Административная панель остаётся доступной по <code>/admin/</code>.</p>
+<h3 id="62-crud-">6.2. Примеры CRUD-запросов</h3>
+<p>Для проверки POST в Postman был создан временный тип автобуса:</p>
+<pre><code class="language-json">{
+  &quot;type_name&quot;: &quot;Тестовый тип автобуса&quot;,
+  &quot;capacity&quot;: 30
+}
+</code></pre>
+<p><img alt="Создание типа автобуса" src="../images/%D1%83%D1%81%D0%BF%D0%B5%D1%88%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.png" /></p>
+<p><em>Рисунок 4 - POST <code>/api/bus-types/</code>, ответ 201 с созданным объектом.</em></p>
+<p>После создания выполнялось полное обновление названия и вместимости через PUT:</p>
+<p><img alt="Полное обновление типа" src="../images/%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.png" /></p>
+<p><em>Рисунок 5 - полное обновление временной записи, ответ 200.</em></p>
+<p>Для PATCH достаточно передать только изменяемые поля, например <code>{"capacity": 50}</code>:</p>
+<p><img alt="Частичное обновление типа" src="../images/%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.png" /></p>
+<p><em>Рисунок 6 - частичное обновление вместимости, ответ 200.</em></p>
+<p>Удаление записи без зависимых объектов возвращает 204. Последующий GET по её идентификатору возвращает 404:</p>
+<p><img alt="Удаление временного типа" src="../images/%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.png" /></p>
+<p><em>Рисунок 7 - успешное удаление, ответ без тела.</em></p>
+<p><img alt="Поиск удалённого объекта" src="../images/%D0%BF%D0%BE%D0%B8%D1%81%D0%BA_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.png" /></p>
+<p><em>Рисунок 8 - объект после удаления не найден, ответ 404.</em></p>
+<h3 id="63">6.3. Защищённое удаление и изменение связанных данных</h3>
+<p>При удалении объекта с защищёнными зависимостями Django вызывает <code>ProtectedError</code>. В проекте он преобразуется в понятную ошибку API с кодом 400:</p>
+<pre><code class="language-python">def delete_object(instance):
+    try:
+        instance.delete()
+    except ProtectedError:
+        raise ValidationError(
+            &quot;Нельзя удалить объект: на него ссылаются другие записи. &quot;
+            &quot;Для увольнения, списания или закрытия используйте изменение соответствующих полей.&quot;,
+        )
+</code></pre>
+<p>Эта функция вызывается из <code>perform_destroy()</code> представлений, у моделей которых есть защищённые зависимые записи. Например, нельзя удалить тип с автобусами, класс с водителями или тарифами, маршрут с назначениями и назначение со сменами.</p>
+<p><img alt="Удаление используемого типа" src="../images/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0_%D0%B7%D0%B0%D1%89%D0%B8%D1%89%D0%B5%D0%BD_%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.png" /></p>
+<p><em>Рисунок 9 - защищённое удаление возвращает 400 вместо ошибки сервера.</em></p>
+<p>Списание автобуса оформляется через PATCH поля <code>write_off_date</code>, увольнение - через <code>dismissal_date</code>, закрытие маршрута - через <code>is_active=false</code>. Записи сохраняются в базе.</p>
+<p>В существующих <code>perform_update()</code> дополнительно проверяется согласованность зависимых данных:</p>
+<ul>
+<li>Новые даты поступления автобуса и трудоустройства водителя не должны оказаться позже начала существующих назначений и использующих их смен.</li>
+<li>Даты списания и увольнения не должны оставлять бессрочные назначения или назначения и смены, заканчивающиеся после выбранной даты.</li>
+<li>Для плановых смен используются участники назначения, для выполненных - фактические участники, включая замены. Отменённые смены при проверке использования автобуса и участия водителя не учитываются.</li>
+<li>При деактивации маршрута проверяются назначения с отсутствующим окончанием или окончанием не раньше текущей даты и будущие запланированные смены.</li>
+<li>Если у назначения есть смены, нельзя изменить его водителя, автобус или маршрут. Новый период обязан включать все связанные смены. Для другого закрепления следует завершить прежнее и создать новое.</li>
+</ul>
+<p>Сравнение дат смен выполняется после перевода времени в часовой пояс проекта. Проверки действуют при PUT и PATCH. Связанные данные автоматически не изменяются: диспетчер предварительно корректирует их отдельными CRUD-запросами.</p>
+<p><img alt="Списание при действующем назначении" src="../images/%D0%BF%D0%BE%D0%BF%D1%8B%D1%82%D0%BA%D0%B0_%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%D0%B0_%D1%81_%D0%B4%D0%B5%D0%B9%D1%81%D1%82_%D0%BD%D0%B0%D0%B7%D0%BD%D0%B0%D1%87.png" /></p>
+<p><em>Рисунок 10 - списание автобуса отклонено до завершения его назначения.</em></p>
+<h2 id="6">6. Реализация вложенных объектов</h2>
+<h3 id="61">6.1. Связь один ко многим: тип автобуса и автобусы</h3>
+<p>GET <code>/api/bus-types/&lt;id&gt;/</code> возвращает характеристики типа и вложенный список его автобусов. Используется существующее обратное имя <code>buses</code>:</p>
+<pre><code class="language-python">class BusTypeDetailSerializer(BusTypeSerializer):
+    buses = BusSerializer(many=True, read_only=True)
+
+    class Meta:
+        model = BusType
+        fields = [&quot;bus_type_id&quot;, &quot;type_name&quot;, &quot;capacity&quot;, &quot;buses&quot;]
+</code></pre>
+<p>Для действия <code>retrieve</code> выбирается подробный сериализатор; для списка, создания и обновления - основной:</p>
+<pre><code class="language-python">def get_serializer_class(self):
+    if self.action == &quot;retrieve&quot;:
+        return BusTypeDetailSerializer
+    return self.serializer_class
+</code></pre>
+<p>Список <code>buses</code> доступен только для чтения и включает исторические записи, в том числе списанные автобусы. Создание и изменение автобусов выполняется через их собственный ресурс.</p>
+<p><img alt="Вложенные автобусы типа" src="../images/%D0%B2%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D1%80_1.png" /></p>
+<p><em>Рисунок 11 - тип автобуса со списком связанных автобусов, включая списанный.</em></p>
+<h3 id="62">6.2. Связь многие ко многим: водитель и маршруты</h3>
+<p>GET <code>/api/drivers/&lt;id&gt;/</code> использует <code>DriverDetailSerializer</code>. Он наследует обычные поля водителя, включая стаж и оклад, и добавляет маршруты:</p>
+<pre><code class="language-python">class DriverDetailSerializer(DriverSerializer):
+    routes = RouteSerializer(source=&quot;routes.distinct&quot;, many=True, read_only=True)
+
+    class Meta(DriverSerializer.Meta):
+        fields = DriverSerializer.Meta.fields + [&quot;routes&quot;]
+</code></pre>
+<p>Связь проходит через <code>DriverAssignment</code>. Если водитель несколько раз назначался на один маршрут, <code>source="routes.distinct"</code> устраняет повторение маршрута. Вложенный список показывает маршруты по действующим и историческим назначениям. В <code>DriverViewSet.get_serializer_class()</code> выбор подробного сериализатора также выполняется только для <code>retrieve</code>.</p>
+<p><img alt="Вложенные маршруты водителя" src="../images/%D0%B2%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D1%80_2.png" /></p>
+<p><em>Рисунок 12 - данные водителя и вложенный список его маршрутов.</em></p>
+<h2 id="7">7. Реализация аналитических запросов</h2>
+<p>Все шесть запросов реализованы внутри существующих ViewSet через <code>@action</code>, используют метод GET и возвращают <code>Response</code>. Их URL автоматически формируются тем же роутером. Запросы не изменяют данные и наследуют разрешение <code>IsAdminUser</code>.</p>
+<h3 id="71">7.1. Водители маршрута и график их работы</h3>
+<p><strong>GET <code>/api/routes/&lt;id&gt;/drivers-schedule/</code></strong> выполняет требование о списке водителей маршрута с графиком. <code>&lt;id&gt;</code> означает первичный ключ маршрута, а не <code>route_number</code>. Необязательный параметр <code>date</code> имеет формат <code>YYYY-MM-DD</code>:</p>
+<pre><code class="language-text">/api/routes/1/drivers-schedule/?date=2026-11-25
+</code></pre>
+<p>Используются <code>Route</code>, <code>DriverAssignment</code>, <code>Driver</code>, <code>Bus</code> и <code>WorkShift</code>. Сначала <code>self.get_object()</code> получает маршрут, затем выбираются назначения, действующие на выбранную дату:</p>
+<pre><code class="language-python">route = self.get_object()
+date_value = request.query_params.get(&quot;date&quot;)
+selected_date = get_request_date(date_value)
+assignments = route.assignments.filter(start_date__lte=selected_date).filter(
+    Q(end_date__isnull=True) | Q(end_date__gte=selected_date),
+).select_related(&quot;driver&quot;).order_by(&quot;driver_id&quot;, &quot;assignment_id&quot;)
+</code></pre>
+<p>Водители помещаются в словарь по первичному ключу. Благодаря этому закреплённый водитель не повторяется и может иметь пустой список смен.</p>
+<p>Если дата передана, выбираются все смены данного маршрута, пересекающие выбранные сутки в часовом поясе проекта, в том числе по историческим назначениям. Если даты нет, используются текущая дата для отбора назначений и все смены этих действующих назначений; результат не ограничивается только сегодняшними сменами.</p>
+<p>В каждой смене отдельно возвращаются <code>planned_driver</code>, <code>planned_bus</code>, <code>actual_driver</code>, <code>actual_bus</code>, плановые времена, <code>status</code>, код и название причины отклонения. Фактические участники без указанных значений представлены как <code>null</code>. Отображаются все статусы, включая отменённые смены. При замене смена добавляется и плановому, и фактическому водителю; это не означает, что оба фактически работали. Различие явно видно по соответствующим полям.</p>
+<p>Ответ содержит <code>route_id</code>, <code>route_number</code> и <code>drivers</code>, у каждого водителя - <code>driver_id</code>, <code>full_name</code> и <code>shifts</code>. Паспортные данные и учётные записи не включаются. Для пустого маршрута список пустой. Несуществующий маршрут даёт 404, некорректная дата - 400.</p>
+<p><img alt="График водителей маршрута" src="../images/%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82_%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81_1.png" /></p>
+<p><em>Рисунок 13 - график по действующим назначениям без параметра даты; видны плановые и фактические участники смены.</em></p>
+<h3 id="72">7.2. Время начала и окончания движения</h3>
+<p><strong>GET <code>/api/routes/service-hours/</code></strong> возвращает время обслуживания всех активных маршрутов. Параметров нет. Данные берутся из <code>Route</code>, а не вычисляются по рабочим сменам:</p>
+<pre><code class="language-python">@action(detail=False, methods=[&quot;get&quot;], url_path=&quot;service-hours&quot;)
+def service_hours(self, request):
+    routes = self.get_queryset().filter(is_active=True).order_by(&quot;route_number&quot;).values(
+        &quot;route_id&quot;, &quot;route_number&quot;, &quot;start_point&quot;, &quot;end_point&quot;,
+        &quot;service_start_time&quot;, &quot;service_end_time&quot;, &quot;interval_minutes&quot;,
+    )
+    return Response(list(routes))
+</code></pre>
+<p>Ответ - список с идентификатором, номером, конечными пунктами, временем начала и окончания и интервалом движения. Маршруты сортируются по номеру; неактивные исключаются.</p>
+<p><img alt="Время движения маршрутов" src="../images/%D0%B0%D0%BD%D0%B0%D0%BB_%D0%B7%D0%B0%D0%BF_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F_%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%BE%D0%B2_2.png" /></p>
+<p><em>Рисунок 14 - время движения активных маршрутов в порядке их номеров.</em></p>
+<h3 id="73">7.3. Общая протяжённость маршрутов</h3>
+<p><strong>GET <code>/api/routes/total-duration/</code></strong> возвращает сумму <code>duration_minutes</code> активных маршрутов. Параметров нет. Агрегатная функция <code>Sum</code> применяется непосредственно к маршрутам:</p>
+<pre><code class="language-python">@action(detail=False, methods=[&quot;get&quot;], url_path=&quot;total-duration&quot;)
+def total_duration(self, request):
+    result = self.get_queryset().filter(is_active=True).aggregate(total_duration_minutes=Sum(&quot;duration_minutes&quot;))
+    if result[&quot;total_duration_minutes&quot;] is None:
+        result[&quot;total_duration_minutes&quot;] = 0
+    return Response(result)
+</code></pre>
+<p>Количество назначений, автобусов и водителей не влияет на результат: каждый маршрут учитывается один раз. При отсутствии активных маршрутов возвращается 0.</p>
+<p>На подготовленном снимке результат равен 125 минутам:</p>
+<pre><code class="language-json">{&quot;total_duration_minutes&quot;: 125}
+</code></pre>
+<p><img alt="Сумма длительностей маршрутов" src="../images/%D0%B0%D0%BD%D0%B0%D0%BB_%D0%B7%D0%B0%D0%BF_%D0%BE%D0%B1%D1%89%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%82%D1%8F%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C.png" /></p>
+<p><em>Рисунок 15 - динамически вычисленная сумма на данных ручной проверки.</em></p>
+<h3 id="74">7.4. Автобусы, не вышедшие на линию</h3>
+<p><strong>GET <code>/api/buses/not-on-line/?date=YYYY-MM-DD</code></strong> показывает автобусы, для которых подтверждён невыход на линию за выбранный день. <code>date</code> обязателен. Отсутствие параметра, неверный формат или несуществующая календарная дата приводят к 400. Проверку выполняет общая функция <code>get_request_date()</code>.</p>
+<p>Используются <code>WorkShift</code>, его <code>assignment</code>, плановый <code>Bus</code>, фактический автобус и <code>BusType</code>. В модели автобуса нет отдельного поля неисправности, поэтому причины определяются только по сохранённым сменам.</p>
+<p>Алгоритм состоит из следующих шагов:</p>
+<ol>
+<li>Формируются начало выбранного дня и начало следующих суток в часовом поясе проекта. Выбираются смены, пересекающие этот интервал, включая ночные.</li>
+<li>В множество <code>worked_bus_ids</code> собираются фактические автобусы всех выполненных смен дня.</li>
+<li>Рассматриваются отменённые смены с причиной <code>bus_breakdown</code> или <code>driver_absence</code>.</li>
+<li>Дополнительно рассматриваются выполненные смены, в которых неисправный плановый автобус заменён другим фактическим автобусом.</li>
+<li>Плановый автобус исключается из кандидатов, если он фактически работал хотя бы в одной другой выполненной смене этого дня, ещё не поступил в автопарк или был списан до выбранной даты.</li>
+<li>Результат собирается в словарь по <code>bus_id</code>; различные причины добавляются без повторов.</li>
+</ol>
+<p>Выбор смен и определение фактически работавших автобусов:</p>
+<pre><code class="language-python">selected_date = get_request_date(request.query_params.get(&quot;date&quot;), required=True)
+day_start = timezone.make_aware(
+    datetime.combine(selected_date, time.min), timezone.get_default_timezone(),
+)
+day_end = day_start + timedelta(days=1)
+shifts = WorkShift.objects.filter(
+    planned_start_at__lt=day_end, planned_end_at__gt=day_start,
+).select_related(&quot;assignment__bus__bus_type&quot;).order_by(&quot;planned_start_at&quot;, &quot;shift_id&quot;)
+
+# Участие хотя бы в одной выполненной смене означает выход автобуса на линию.
+worked_bus_ids = set()
+for shift in shifts:
+    if shift.status == &quot;completed&quot; and shift.actual_bus_id is not None:
+        worked_bus_ids.add(shift.actual_bus_id)
+</code></pre>
+<p>Если отсутствующего водителя заменили, но автобус остался прежним, этот автобус вышел на линию. Он не включается в результат. Резервный автобус без запланированной смены также не считается не вышедшим. Статус <code>planned</code> не означает отмену, а причина <code>other</code> не используется для этого запроса.</p>
+<p>Ответ - список объектов с полями <code>bus_id</code>, <code>registration_number</code>, <code>bus_type</code> и <code>reasons</code>. Причины представлены по-русски. При отсутствии подтверждённых случаев возвращается <code>[]</code>.</p>
+<p><img alt="Невыход автобусов на линию" src="../images/%D0%B0%D0%BD%D0%B0%D0%BB_%D0%B7%D0%B0%D0%BF_%D0%BD%D0%B5_%D0%B2%D1%8B%D1%88%D0%B5%D0%B4_%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8E.png" /></p>
+<p><em>Рисунок 16 - за 26.11.2026 показаны автобус с неисправностью и автобус, не вышедший из-за отсутствия водителя.</em></p>
+<h3 id="75">7.5. Количество работающих водителей каждого класса</h3>
+<p><strong>GET <code>/api/driver-classes/driver-count/</code></strong> выполняет подсчёт на текущую дату без входных параметров. Используются <code>DriverClass</code>, обратная связь <code>drivers</code>, <code>annotate()</code> и фильтрованный <code>Count()</code>:</p>
+<pre><code class="language-python">@action(detail=False, methods=[&quot;get&quot;], url_path=&quot;driver-count&quot;)
+def driver_count(self, request):
+    today = timezone.localdate()
+    classes = self.get_queryset().annotate(
+        driver_count=Count(&quot;drivers&quot;, filter=(
+            Q(drivers__employment_date__lte=today)
+            &amp; (Q(drivers__dismissal_date__isnull=True) | Q(drivers__dismissal_date__gte=today))
+        )),
+    ).order_by(&quot;class_id&quot;).values(&quot;class_id&quot;, &quot;class_name&quot;, &quot;driver_count&quot;)
+    return Response(list(classes))
+</code></pre>
+<p>Учитываются водители с датой трудоустройства не позже сегодняшней и без даты увольнения либо с увольнением сегодня или позднее. Увольнение сегодня означает последний рабочий день. Уволенные ранее и ещё не приступившие к работе сотрудники исключаются.</p>
+<p>Подсчёт выполняется по водителям, а не назначениям или сменам. Все классы сохраняются в результате, в том числе с количеством 0. Ответ содержит <code>class_id</code>, <code>class_name</code> и <code>driver_count</code>.</p>
+<p><img alt="Количество водителей по классам" src="../images/%D0%B0%D0%BD%D0%B0%D0%BB_%D0%B7%D0%B0%D0%BF_%D0%BA%D0%BE%D0%BB_%D0%B2%D0%BE%D0%B4%D0%B8%D1%82_%D0%BF%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0%D0%BC.png" /></p>
+<p><em>Рисунок 17 - на данных ручной проверки получено по два работающих водителя каждого класса.</em></p>
+<h3 id="76">7.6. Сводный отчёт по автобусному парку</h3>
+<p><strong>GET <code>/api/bus-types/park-report/</code></strong> формирует общий отчёт на текущую дату. Параметров нет. Исторический отчёт за произвольную дату не предусмотрен: схема не содержит полной истории изменения характеристик маршрутов и классов водителей.</p>
+<h4 id="_1">Отбор актуальных данных</h4>
+<p>В начале <code>park_report()</code> один раз определяется <code>current_date</code>. Затем выбираются автобусы, находящиеся в автопарке, работающие водители, активные маршруты и действующие назначения:</p>
+<pre><code class="language-python">current_date = timezone.localdate()
+
+# Получение действующих автобусов, водителей, маршрутов и назначений.
+current_buses = Bus.objects.filter(arrival_date__lte=current_date).filter(
+    Q(write_off_date__isnull=True) | Q(write_off_date__gte=current_date),
+)
+working_drivers = Driver.objects.filter(employment_date__lte=current_date).filter(
+    Q(dismissal_date__isnull=True) | Q(dismissal_date__gte=current_date),
+)
+active_routes = Route.objects.filter(is_active=True)
+current_assignments = DriverAssignment.objects.filter(
+    start_date__lte=current_date, bus__in=current_buses,
+    driver__in=working_drivers, route__in=active_routes,
+).filter(Q(end_date__isnull=True) | Q(end_date__gte=current_date))
+</code></pre>
+<p>Даты окончания включаются в период. Для назначений дополнительно проверяется, что их автобус, водитель и маршрут присутствуют в соответствующих актуальных выборках. Поэтому завершённые и будущие назначения, списанные и ещё не поступившие автобусы, уволенные и будущие сотрудники не формируют текущие списки обслуживания маршрутов.</p>
+<h4 id="_2">Общая статистика</h4>
+<p>Общие количества считаются напрямую по <code>current_buses</code>, <code>working_drivers</code> и <code>active_routes</code>. Поэтому резервный автобус без назначения и работающий водитель без назначения входят в общие показатели.</p>
+<p>Активный маршрут без текущего назначения учитывается в общей статистике маршрутов, но не относится ни к одной группе типов автобусов. Если активных маршрутов нет, их количество и общая длительность равны нулю, а списки маршрутов в группах пусты.</p>
+<p>Для общей длительности применяется <code>active_routes.aggregate(total=Sum("duration_minutes"))</code>. Выборка не проходит через назначения: маршрут с несколькими автобусами учитывается один раз. Два разных маршрута одинаковой длительности учитываются оба. При пустой выборке <code>None</code> заменяется на 0.</p>
+<p>В <code>summary</code> возвращаются общее количество автобусов, водителей и маршрутов, общая длительность в минутах и средние возраст и стаж водителей.</p>
+<h4 id="_3">Группировка по типам автобусов</h4>
+<p>Перебираются все существующие типы автобусов. Для каждого выбираются текущие назначения с автобусами этого типа, затем уникальные маршруты и водители:</p>
+<pre><code class="language-python">for bus_type in self.get_queryset().order_by(&quot;bus_type_id&quot;):
+    type_assignments = current_assignments.filter(bus__bus_type=bus_type)
+    type_routes = active_routes.filter(assignments__in=type_assignments).distinct().order_by(&quot;route_number&quot;)
+    type_drivers = working_drivers.filter(assignments__in=type_assignments).distinct()
+    routes = []
+</code></pre>
+<p>Каждая группа содержит <code>bus_type_id</code>, <code>type_name</code>, <code>capacity</code>, <code>bus_count</code>, <code>driver_count</code>, <code>route_count</code>, <code>total_duration_minutes</code>, два средних значения и <code>routes</code>.</p>
+<p>Количество автобусов группы берётся из действующих автобусов этого типа, поэтому резерв включается в количество. Но резерв без назначения не добавляется в список какого-либо маршрута. Тип без действующих автобусов или маршрутов остаётся в отчёте с нулевыми количествами и пустым списком.</p>
+<h4 id="_4">Вложенные маршруты и участники</h4>
+<p>Все характеристики маршрута получаются через <code>RouteSerializer</code>: идентификатор, номер, пункты движения, времена начала и окончания, интервал, длительность и признак активности. Затем к ним добавляются списки автобусов и водителей только соответствующего типа и маршрута:</p>
+<pre><code class="language-python">route_data[&quot;buses&quot;] = []
+route_buses = current_buses.filter(assignments__in=route_assignments).distinct().order_by(&quot;bus_id&quot;)
+for bus in route_buses:
+    route_data[&quot;buses&quot;].append({
+        &quot;bus_id&quot;: bus.pk, &quot;registration_number&quot;: bus.registration_number,
+    })
+route_data[&quot;drivers&quot;] = []
+route_drivers = working_drivers.filter(assignments__in=route_assignments).distinct().select_related(
+    &quot;driver_class&quot;,
+).order_by(&quot;driver_id&quot;)
+for driver in route_drivers:
+    route_data[&quot;drivers&quot;].append({
+        &quot;driver_id&quot;: driver.pk, &quot;full_name&quot;: str(driver).strip(),
+        &quot;driver_class&quot;: driver.driver_class.class_name,
+        &quot;total_experience_months&quot;: driver.calculate_total_experience(as_of_date=current_date),
+    })
+</code></pre>
+<p>Водитель возвращается с идентификатором, ФИО, названием класса и общим стажем. Паспорт, учётная запись и финансовые показатели в отчёт не включаются. <code>distinct()</code> не позволяет повторить автобус с несколькими водителями или водителя с несколькими подходящими назначениями.</p>
+<p>Маршрут может присутствовать в нескольких группах, если его обслуживают разные типы автобусов. В каждой группе показываются только её автобусы и связанные с ними водители. Групповая длительность считается по уникальным маршрутам группы. Общая длительность считается независимо от групп, поэтому общие показатели нельзя получать сложением групповых длительностей.</p>
+<p>Например, если маршрут длительностью 40 минут обслуживается двумя типами, в каждой из двух групп будет по 40 минут, а в общей сумме - только 40. <code>Sum(distinct=True)</code> по самим значениям длительностей не используется, поскольку это исключило бы разные маршруты с одинаковой длительностью.</p>
+<p>Разовые замены из <code>WorkShift</code> не меняют эту группировку: отчёт описывает действующие закрепления, а не фактический выход за отдельный день.</p>
+<h4 id="_5">Средний возраст и общий стаж</h4>
+<p>Вспомогательная функция <code>calculate_driver_averages()</code> используется для всего парка и для уникальных водителей каждой группы:</p>
+<pre><code class="language-python">def calculate_driver_averages(drivers, current_date):
+    driver_count = 0
+    total_age = 0
+    total_experience = 0
+    for driver in drivers:
+        age = current_date.year - driver.birth_date.year
+        if (current_date.month, current_date.day) &lt; (driver.birth_date.month, driver.birth_date.day):
+            age -= 1
+        total_age += age
+        total_experience += driver.calculate_total_experience(as_of_date=current_date)
+        driver_count += 1
+    if driver_count == 0:
+        return None, None
+    return round(total_age / driver_count, 2), round(total_experience / driver_count, 2)
+</code></pre>
+<p>Возраст рассчитывается в полных годах с проверкой, наступил ли день рождения. Общий стаж берётся из уже существующего <code>calculate_total_experience(as_of_date=current_date)</code>. Суммы делятся на количество водителей, результат округляется до двух знаков. При отсутствии водителей возвращается <code>None</code>, то есть <code>null</code> в JSON. Финансовые показатели функция не вычисляет.</p>
+<h4 id="_6">Структура ответа и ручная проверка</h4>
+<p>На верхнем уровне находятся <code>report_date</code>, <code>summary</code> и <code>bus_types</code>. Ниже приведена общая часть ответа, видимая на подготовленном снимке от 29.11.2026; группы находятся в массиве <code>bus_types</code>:</p>
+<pre><code class="language-json">{
+  &quot;report_date&quot;: &quot;2026-11-29&quot;,
+  &quot;summary&quot;: {
+    &quot;total_bus_count&quot;: 7,
+    &quot;total_driver_count&quot;: 6,
+    &quot;total_route_count&quot;: 3,
+    &quot;total_duration_minutes&quot;: 125,
+    &quot;average_driver_age_years&quot;: 39.17,
+    &quot;average_driver_experience_months&quot;: 73.0
+  }
+}
+</code></pre>
+<p>Это фрагмент ответа ручной проверки, а не полный JSON отчёта и не значения, заданные в коде. При изменении записей или даты результаты пересчитываются.</p>
+<p><img alt="Сводный отчёт по автопарку" src="../images/%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D1%81%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D1%91%D1%82.png" /></p>
+<p><em>Рисунок 18 - общая статистика и начало группы ПАЗ: два автобуса, два водителя, один маршрут длительностью 40 минут.</em></p>
+<h2 id="8">8. Расчёт стажа и оклада водителей</h2>
+<h3 id="81">8.1. Общий стаж в полных месяцах</h3>
+<p>В модели <code>Driver</code> метод <code>calculate_total_experience(as_of_date=None)</code> складывает предыдущий стаж и полные месяцы работы в данном автопарке. Ниже приведён фактический код метода:</p>
+<pre><code class="language-python">def calculate_total_experience(self, as_of_date=None):
+    if as_of_date is None:
+        as_of_date = timezone.localdate()
+    end_date = as_of_date
+    if self.dismissal_date is not None and self.dismissal_date &lt; end_date:
+        end_date = self.dismissal_date
+    months = (end_date.year - self.employment_date.year) * 12
+    months += end_date.month - self.employment_date.month
+    if end_date.day &lt; self.employment_date.day:
+        months -= 1
+    if months &lt; 0:
+        months = 0
+    return self.experience_months_before_employment + months
+</code></pre>
+<p>Если дата расчёта не передана, используется <code>timezone.localdate()</code>. Более ранняя дата увольнения ограничивает расчёт: после увольнения стаж в этом автопарке не увеличивается. При будущем увольнении расчёт выполняется до даты запроса.</p>
+<p>Количество месяцев определяется разницей лет и месяцев. Если день окончания меньше дня трудоустройства, один месяц вычитается. Отрицательный результат заменяется нулём, поэтому при будущем трудоустройстве предыдущий стаж сохраняется.</p>
+<p>Например, между 15.01.2024 и 10.03.2025 получается 13 полных месяцев. При предыдущем стаже 24 месяца общий стаж равен 37 месяцам. Параметр <code>as_of_date</code> позволяет проверять расчёт на фиксированных датах и использовать ту же логику в сводном отчёте.</p>
+<h3 id="82">8.2. Определение тарифного оклада</h3>
+<p>Метод <code>calculate_monthly_salary()</code> повторно использует расчёт стажа и выбирает тариф соответствующего класса:</p>
+<pre><code class="language-python">def calculate_monthly_salary(self, as_of_date=None):
+    total_experience = self.calculate_total_experience(as_of_date)
+    tariffs = SalaryTariff.objects.filter(driver_class_id=self.driver_class_id)
+    for tariff in tariffs:
+        if total_experience &gt;= tariff.experience_from_month:
+            if tariff.experience_to_month is None or total_experience &lt;= tariff.experience_to_month:
+                return tariff.monthly_salary
+    return None
+</code></pre>
+<p>Диапазон включает обе границы. <code>experience_to_month=None</code> означает отсутствие верхней границы. Если подходящий тариф отсутствует, возвращается <code>None</code>, а не нулевой оклад. Сумма сохраняет тип <code>Decimal</code>.</p>
+<p>Для уволенного водителя может возвращаться тарифный оклад по сохранённым классу и стажу на момент увольнения. Это не начисление заработной платы после увольнения. Расчёта по часам, премий и налогов в проекте нет. История изменения тарифов и классов отдельно не хранится.</p>
+<p><img alt="Зарплатные тарифы" src="../images/salary_tariffs.png" /></p>
+<p><em>Рисунок 19 - тарифы с включёнными границами стажа и диапазоном без верхней границы.</em></p>
+<h3 id="83-api">8.3. Вычисляемые поля API</h3>
+<p>В <code>DriverSerializer</code> объявлены <code>total_experience_months</code> и <code>monthly_salary</code> как <code>SerializerMethodField</code>. Их значения получают методы модели; сериализатор не дублирует расчёты:</p>
+<pre><code class="language-python">total_experience_months = serializers.SerializerMethodField()
+monthly_salary = serializers.SerializerMethodField()
+</code></pre>
+<p>Методы получения значений обращаются к модели и форматируют денежное значение:</p>
+<pre><code class="language-python">def get_total_experience_months(self, driver):
+    return driver.calculate_total_experience()
+
+def get_monthly_salary(self, driver):
+    salary = driver.calculate_monthly_salary()
+    if salary is None:
+        return None
+    return serializers.DecimalField(
+        max_digits=12, decimal_places=2, coerce_to_string=True,
+    ).to_representation(salary)
+</code></pre>
+<p>Общий стаж и текущий тарифный оклад не хранятся в дополнительных столбцах <code>Driver</code>: они зависят от даты и существующих тарифов. Два вычисляемых поля доступны только для чтения при POST, PUT и PATCH. Поле <code>user</code> также оставлено только для чтения.</p>
+<p>Оба значения присутствуют в GET <code>/api/drivers/</code> и GET <code>/api/drivers/&lt;id&gt;/</code>. В подробном ответе сохраняются вложенные маршруты благодаря наследованию сериализатора. Оклад представляется строкой с двумя знаками после точки, например <code>"90000.00"</code>, а отсутствие тарифа - <code>null</code>.</p>
+<p><img alt="Вычисляемый стаж и оклад" src="../images/%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D1%82%D0%B0%D0%B6%D0%B0_%D0%B8_%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F.png" /></p>
+<p><em>Рисунок 20 - подробные данные водителя с общим стажем 120 месяцев и тарифным окладом 90000.00 на момент ручной проверки.</em></p>
+<h2 id="9">9. Регистрация, аутентификация и права доступа</h2>
+<h3 id="91-djoser">9.1. Настройки и основные запросы Djoser</h3>
+<p>В <code>INSTALLED_APPS</code> подключены <code>rest_framework</code>, <code>rest_framework.authtoken</code> и <code>djoser</code>. Для учётных записей используется стандартная модель Django <code>User</code>. В основном файле маршрутов подключены <code>djoser.urls</code> и <code>djoser.urls.authtoken</code> под префиксом <code>/auth/</code>.</p>
+<p>В настройках DRF используются токенная и сессионная аутентификация:</p>
+<pre><code class="language-python">REST_FRAMEWORK = {
+    &quot;DEFAULT_AUTHENTICATION_CLASSES&quot;: [
+        &quot;rest_framework.authentication.TokenAuthentication&quot;,
+        &quot;rest_framework.authentication.SessionAuthentication&quot;,
+    ],
+    &quot;DEFAULT_PERMISSION_CLASSES&quot;: [
+        &quot;rest_framework.permissions.IsAuthenticated&quot;,
+    ],
+}
+</code></pre>
+<p><code>TokenAuthentication</code> обрабатывает заголовок с токеном. <code>SessionAuthentication</code> позволяет сотруднику работать через авторизованную сессию Django, например после входа в административную панель. Глобальное разрешение — <code>IsAuthenticated</code>, а ограничение служебных ресурсов сотрудниками задано непосредственно в девяти ViewSet.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение и результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/</code></td>
+<td>Регистрация; при корректных данных 201</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/login/</code></td>
+<td>Вход по <code>username</code> и <code>password</code>; 200 с <code>auth_token</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/me/</code></td>
+<td>Данные текущего пользователя; 200 при действительной аутентификации</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/logout/</code></td>
+<td>Выход и удаление токена; 204</td>
+</tr>
+</tbody>
+</table>
+<p>Для регистрации и входа передаются <code>username</code> и <code>password</code>; при регистрации можно передать <code>email</code>. Пароль обрабатывается стандартным механизмом Django и хранится в виде хеша. В JSON-ответе регистрации и профиля пароля нет. Повторное имя пользователя и некорректные входные данные вызывают 400; неверные данные для входа не позволяют получить токен.</p>
+<p>Полученный токен передаётся в каждом защищённом запросе. Пример заголовка с условным значением:</p>
+<pre><code class="language-http">Authorization: Token &lt;условный_токен&gt;
+</code></pre>
+<p>Токен принадлежит определённому пользователю. GET <code>/auth/users/me/</code> возвращает именно его профиль. После выхода старый токен недействителен; при повторном входе можно получить действительный токен снова. Для проверки выхода не следует одновременно использовать активную Django-сессию, поскольку это отдельный способ аутентификации.</p>
+<p><img alt="Успешный выход" src="../images/%D0%B2%D1%8B%D1%85%D0%BE%D0%B4_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F.png" /></p>
+<p><em>Рисунок 21 - выход через Djoser, ответ 204.</em></p>
+<h3 id="92">9.2. Разграничение прав</h3>
+<table>
+<thead>
+<tr>
+<th>Пользователь</th>
+<th>Доступные действия</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Неавторизованный</td>
+<td>Регистрация и получение токена по верным учётным данным; служебные ресурсы недоступны</td>
+</tr>
+<tr>
+<td>Зарегистрированный, <code>is_staff=False</code></td>
+<td>Вход, собственный профиль и выход; данные парка, паспорта, оклады, CRUD и аналитика недоступны</td>
+</tr>
+<tr>
+<td>Сотрудник, <code>is_staff=True</code></td>
+<td>Все девять служебных ресурсов, допустимые CRUD-операции, вложенные ответы и шесть аналитических запросов</td>
+</tr>
+</tbody>
+</table>
+<p><code>IsAdminUser</code>, несмотря на название, проверяет признак <code>is_staff</code>, а не требует обязательно <code>is_superuser=True</code>. В учебном проекте сотрудник выполняет роль диспетчера. Разрешения распространяются и на дополнительные действия <code>@action</code>.</p>
+<p>Публичная регистрация не назначает права сотрудника или суперпользователя. Передача полей <code>is_staff</code> и <code>is_superuser</code> в стандартный пользовательский сериализатор не даёт эти права: они не входят в его редактируемые поля. Сотрудника можно назначить через административную панель. Профили других пользователей защищены стандартными разрешениями и скрытием пользователей Djoser.</p>
+<p>В <code>DriverSerializer</code> поле <code>user</code> доступно только для чтения. Клиент не может связать свою учётную запись с произвольным водителем через API. Водитель может существовать без пользователя, а регистрация не создаёт и не связывает такую запись автоматически.</p>
+<p>Ниже показаны разные результаты проверки доступа к одному служебному ресурсу:</p>
+<p><img alt="Доступ без токена" src="../images/%D0%B1%D0%B5%D0%B7_%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0.png" /></p>
+<p><em>Рисунок 22 - без аутентификации список автобусов недоступен, ответ 401.</em></p>
+<p><img alt="Недостаточно прав" src="../images/%D0%BD%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%82_%D0%BF%D1%80%D0%B0%D0%B2.png" /></p>
+<p><em>Рисунок 23 - зарегистрированному пользователю без статуса сотрудника отказано, ответ 403.</em></p>
+<p><img alt="Доступ сотрудника" src="../images/%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B0%D0%B2%D1%82%D0%BE%D0%BF_%D1%81%D1%83%D0%BF%D0%B5%D1%80_%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%BC.png" /></p>
+<p><em>Рисунок 24 - авторизованный суперпользователь, имеющий статус сотрудника, получает данные, ответ 200.</em></p>
+<p><img alt="Недействительный токен" src="../images/%D0%BD%D0%B5%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2_%D1%82%D0%BE%D0%BA%D0%B5%D0%BD.png" /></p>
+<p><em>Рисунок 25 - заведомо недействительное значение токена отклонено с кодом 401.</em></p>
+<h3 id="93-djoser">9.3. Остальные стандартные маршруты Djoser</h3>
+<p>Подключение <code>djoser.urls</code> также регистрирует приведённые ниже маршруты. Это стандартные возможности библиотеки, а не собственные представления автобусного парка.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/</code></td>
+<td>Список пользователей с ограничениями Djoser; обычному пользователю видна собственная запись</td>
+</tr>
+<tr>
+<td>GET, PUT, PATCH, DELETE</td>
+<td><code>/auth/users/&lt;id&gt;/</code></td>
+<td>Просмотр, изменение или удаление учётной записи согласно разрешениям Djoser</td>
+</tr>
+<tr>
+<td>PUT, PATCH, DELETE</td>
+<td><code>/auth/users/me/</code></td>
+<td>Изменение или удаление собственной учётной записи</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/set_password/</code></td>
+<td>Смена пароля</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/set_username/</code></td>
+<td>Смена имени пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_password/</code></td>
+<td>Запрос восстановления пароля</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_password_confirm/</code></td>
+<td>Подтверждение восстановления пароля</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_username/</code></td>
+<td>Запрос восстановления имени пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_username_confirm/</code></td>
+<td>Подтверждение восстановления имени пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/activation/</code></td>
+<td>Активация учётной записи</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/resend_activation/</code></td>
+<td>Повторная отправка активации</td>
+</tr>
+</tbody>
+</table>
+<p>Роутер Djoser также предоставляет корневой GET <code>/auth/</code>. Наличие маршрутов восстановления и активации не означает, что в лабораторной работе настроена и проверена отправка писем. Основной проверенный сценарий - регистрация без отдельной активации, вход, собственный профиль, выход и ограничения доступа. Изменение и удаление чужих учётных записей обычному пользователю недоступно.</p>
+<h2 id="10">10. Тестирование</h2>
+<h3 id="101-postman">10.1. Ручная проверка в Postman</h3>
+<p>Для ручной проверки использовался Postman. Запросы к защищённым ресурсам выполнялись с учётными данными сотрудника, а ограничения дополнительно проверялись без аутентификации и от обычного пользователя. Скриншоты соответствующих результатов приведены в разделах выше.</p>
+<p>Проверялись получение объектов и списков, создание, PUT, PATCH и удаление, ошибки валидации, защищённое удаление, вложенные связи, аналитика, вычисляемые характеристики водителя и работа Djoser. Снимки показывают отдельные результаты проверки на подготовленных данных; значения аналитики зависят от содержимого базы и даты запроса.</p>
+<table>
+<thead>
+<tr>
+<th>Код</th>
+<th>Значение в проекте</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>Успешное получение, обновление или вход</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Создание записи или регистрация</td>
+</tr>
+<tr>
+<td>204</td>
+<td>Удаление без тела ответа или выход</td>
+</tr>
+<tr>
+<td>400</td>
+<td>Некорректные данные, нарушение связанной логики или защищённое удаление</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Нет действительной токенной аутентификации</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Пользователь аутентифицирован, но не имеет необходимых прав; также возможен отказ сессионной аутентификации</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Объект не найден или недоступен в разрешённой пользователю выборке</td>
+</tr>
+<tr>
+<td>405</td>
+<td>HTTP-метод не поддерживается, например POST для аналитического действия</td>
+</tr>
+</tbody>
+</table>
+<h3 id="102">10.2. Автоматические тесты</h3>
+<p>В <code>transport/tests.py</code> реализованы тесты средствами Django <code>TestCase</code> и DRF <code>APITestCase</code>. Их основные группы:</p>
+<table>
+<thead>
+<tr>
+<th>Класс</th>
+<th>Что проверяется</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SerializerTests</code></td>
+<td>Поля, даты, PATCH, диапазоны тарифов, назначения, смены, замены, вложенные списки и доступность полей для записи</td>
+</tr>
+<tr>
+<td><code>TransportAPITests</code></td>
+<td>CRUD всех ресурсов, защищённое удаление, исторические данные и ограничения связанных изменений</td>
+</tr>
+<tr>
+<td><code>AnalyticsAPITests</code></td>
+<td>Первые пять аналитических запросов, даты, ночные смены, замены, фактический выход автобуса, подсчёт водителей и права</td>
+</tr>
+<tr>
+<td><code>DriverCalculationTests</code></td>
+<td>Полные месяцы стажа, увольнение, границы тарифов, отсутствие тарифа и вычисляемые поля API</td>
+</tr>
+<tr>
+<td><code>ParkReportTests</code></td>
+<td>Группировка, исключение повторов, актуальность участников, пустые выборки, возраст и повторное использование расчёта стажа</td>
+</tr>
+<tr>
+<td><code>AuthenticationTests</code></td>
+<td>Регистрация, настоящий вход через Djoser, токены, выход, защита чужих профилей, права сотрудника и сессионный вход</td>
+</tr>
+</tbody>
+</table>
+<p>Для расчётов используются фиксированные даты и подмена текущей даты там, где это требуется. Проверка входа и выхода выполняется запросами <code>APIClient</code>, а не только принудительной установкой пользователя через <code>force_authenticate</code>.</p>
+<p>Тесты запускаются командой <code>python manage.py test transport</code> и создают данные в отдельной тестовой базе Django. Основную базу нельзя использовать вместо тестовой. При подготовке этого отчёта автоматические тесты приложения повторно не запускались и их код не изменялся; здесь описано фактическое содержимое тестового файла. Проверка документации выполняется отдельно командой <code>mkdocs build --strict</code>.</p>
+<h2 id="11">11. Вывод</h2>
+<p>В ходе лабораторной работы разработан REST API для диспетчера автобусного парка. Созданы связанные модели, сериализаторы с проверками данных, CRUD-операции и маршрутизация. Выполнены оба требования по вложенным объектам и все шесть аналитических запросов варианта, включая сводный отчёт. Общий стаж и тарифный оклад рассчитываются по данным водителя и зарплатным тарифам.</p>
+<p>Для работы с учётными записями использованы Djoser и токенная аутентификация DRF, а доступ к служебным данным ограничен сотрудниками. Работа API демонстрируется запросами Postman и проверяется автоматическими тестами. При выполнении задания были изучены основные средства Django ORM, Django REST Framework и подготовка документации с помощью MkDocs.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
